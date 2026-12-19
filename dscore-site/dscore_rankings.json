@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T16:40:35.153052Z",
+    "generated_at": "2026-12-19T15:45:22.086264Z",
     "season": 2026
   },
   "rankings": {
@@ -407,8 +407,8 @@
         "jump_reaction": 1.0,
         "jump_burst": 1.0,
         "jump_route": -0.9,
-        "predicted_dscore": 29.5,
-        "dscore_gap": 7.8,
+        "predicted_dscore": 29.6,
+        "dscore_gap": 7.7,
         "raw_dscore": 32.3,
         "adj_dscore": 37.3,
         "dwar": 0.63,
@@ -776,8 +776,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.1,
         "jump_route": 0.2,
-        "predicted_dscore": 34.0,
-        "dscore_gap": -4.4,
+        "predicted_dscore": 34.1,
+        "dscore_gap": -4.5,
         "raw_dscore": 24.6,
         "adj_dscore": 29.6,
         "dwar": 0.02,
@@ -1227,8 +1227,8 @@
         "jump_reaction": 0.7,
         "jump_burst": 0.2,
         "jump_route": -0.8,
-        "predicted_dscore": 23.1,
-        "dscore_gap": -0.8,
+        "predicted_dscore": 23.0,
+        "dscore_gap": -0.7,
         "raw_dscore": 17.3,
         "adj_dscore": 22.3,
         "dwar": 0.06,
@@ -1268,8 +1268,8 @@
         "jump_reaction": 1.4,
         "jump_burst": -0.1,
         "jump_route": -1.3,
-        "predicted_dscore": 20.4,
-        "dscore_gap": -0.1,
+        "predicted_dscore": 20.3,
+        "dscore_gap": -0.0,
         "raw_dscore": 15.3,
         "adj_dscore": 20.3,
         "dwar": -0.25,
@@ -1432,8 +1432,8 @@
         "jump_reaction": -0.4,
         "jump_burst": 0.7,
         "jump_route": 0.2,
-        "predicted_dscore": 31.0,
-        "dscore_gap": -13.3,
+        "predicted_dscore": 31.1,
+        "dscore_gap": -13.4,
         "raw_dscore": 12.7,
         "adj_dscore": 17.7,
         "dwar": -0.27,
@@ -1514,8 +1514,8 @@
         "jump_reaction": -1.5,
         "jump_burst": 0.6,
         "jump_route": 0.6,
-        "predicted_dscore": 33.8,
-        "dscore_gap": -16.8,
+        "predicted_dscore": 33.7,
+        "dscore_gap": -16.7,
         "raw_dscore": 12.0,
         "adj_dscore": 17.0,
         "dwar": 0.02,
@@ -1678,8 +1678,8 @@
         "jump_reaction": -2.2,
         "jump_burst": -1.1,
         "jump_route": 0.9,
-        "predicted_dscore": 15.4,
-        "dscore_gap": -6.4,
+        "predicted_dscore": 15.3,
+        "dscore_gap": -6.3,
         "raw_dscore": 4.0,
         "adj_dscore": 9.0,
         "dwar": -0.44,
@@ -2090,8 +2090,8 @@
         "jump_reaction": -0.8,
         "jump_burst": 0.6,
         "jump_route": 0.1,
-        "predicted_dscore": 70.0,
-        "dscore_gap": 4.9,
+        "predicted_dscore": 70.1,
+        "dscore_gap": 4.8,
         "raw_dscore": 76.9,
         "adj_dscore": 74.9,
         "dwar": 0.06,
@@ -2541,8 +2541,8 @@
         "jump_reaction": -1.0,
         "jump_burst": -1.3,
         "jump_route": 0.9,
-        "predicted_dscore": 64.3,
-        "dscore_gap": 3.2,
+        "predicted_dscore": 64.2,
+        "dscore_gap": 3.3,
         "raw_dscore": 69.5,
         "adj_dscore": 67.5,
         "dwar": -0.19,
@@ -2582,8 +2582,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 69.4,
-        "dscore_gap": -3.7,
+        "predicted_dscore": 69.3,
+        "dscore_gap": -3.6,
         "raw_dscore": 67.7,
         "adj_dscore": 65.7,
         "dwar": -0.25,
@@ -3117,8 +3117,8 @@
         "jump_reaction": -0.4,
         "jump_burst": 0.4,
         "jump_route": 0.2,
-        "predicted_dscore": 74.3,
-        "dscore_gap": 4.5,
+        "predicted_dscore": 74.2,
+        "dscore_gap": 4.6,
         "raw_dscore": 78.8,
         "adj_dscore": 78.8,
         "dwar": 0.59,
@@ -3404,8 +3404,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 63.3,
-        "dscore_gap": -4.6,
+        "predicted_dscore": 63.2,
+        "dscore_gap": -4.5,
         "raw_dscore": 58.7,
         "adj_dscore": 58.7,
         "dwar": -0.27,
@@ -3445,8 +3445,8 @@
         "jump_reaction": -1.4,
         "jump_burst": -1.0,
         "jump_route": 0.6,
-        "predicted_dscore": 52.9,
-        "dscore_gap": 3.4,
+        "predicted_dscore": 53.0,
+        "dscore_gap": 3.3,
         "raw_dscore": 56.3,
         "adj_dscore": 56.3,
         "dwar": -0.32,
@@ -3855,8 +3855,8 @@
         "jump_reaction": -0.9,
         "jump_burst": -0.6,
         "jump_route": 0.5,
-        "predicted_dscore": 55.2,
-        "dscore_gap": -9.0,
+        "predicted_dscore": 55.3,
+        "dscore_gap": -9.1,
         "raw_dscore": 46.2,
         "adj_dscore": 46.2,
         "dwar": -0.69,
@@ -3937,8 +3937,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 61.8,
-        "dscore_gap": -21.8,
+        "predicted_dscore": 61.7,
+        "dscore_gap": -21.7,
         "raw_dscore": 40.0,
         "adj_dscore": 40.0,
         "dwar": -0.25,
@@ -4019,8 +4019,8 @@
         "jump_reaction": -1.1,
         "jump_burst": 0.8,
         "jump_route": 0.3,
-        "predicted_dscore": 67.3,
-        "dscore_gap": -36.1,
+        "predicted_dscore": 67.2,
+        "dscore_gap": -36.0,
         "raw_dscore": 31.2,
         "adj_dscore": 31.2,
         "dwar": 0.04,
@@ -4103,8 +4103,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 54.0,
-        "dscore_gap": 30.2,
+        "predicted_dscore": 53.9,
+        "dscore_gap": 30.3,
         "raw_dscore": 77.2,
         "adj_dscore": 84.2,
         "dwar": 1.87,
@@ -4513,8 +4513,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 55.6,
-        "dscore_gap": 7.6,
+        "predicted_dscore": 55.5,
+        "dscore_gap": 7.7,
         "raw_dscore": 56.2,
         "adj_dscore": 63.2,
         "dwar": 0.6,
@@ -4595,8 +4595,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 59.9,
-        "dscore_gap": 2.0,
+        "predicted_dscore": 59.8,
+        "dscore_gap": 2.1,
         "raw_dscore": 54.9,
         "adj_dscore": 61.9,
         "dwar": 0.49,
@@ -4759,8 +4759,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 52.9,
-        "dscore_gap": 5.8,
+        "predicted_dscore": 53.0,
+        "dscore_gap": 5.7,
         "raw_dscore": 51.7,
         "adj_dscore": 58.7,
         "dwar": 0.36,
@@ -4800,8 +4800,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 54.9,
-        "dscore_gap": 3.1,
+        "predicted_dscore": 54.8,
+        "dscore_gap": 3.2,
         "raw_dscore": 51.0,
         "adj_dscore": 58.0,
         "dwar": 0.42,
@@ -4841,8 +4841,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 56.0,
-        "dscore_gap": 0.6,
+        "predicted_dscore": 55.9,
+        "dscore_gap": 0.7,
         "raw_dscore": 49.6,
         "adj_dscore": 56.6,
         "dwar": 0.27,
@@ -4964,8 +4964,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 52.6,
-        "dscore_gap": 2.4,
+        "predicted_dscore": 52.7,
+        "dscore_gap": 2.3,
         "raw_dscore": 48.0,
         "adj_dscore": 55.0,
         "dwar": 0.24,
@@ -5251,8 +5251,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 58.4,
-        "dscore_gap": -7.5,
+        "predicted_dscore": 58.3,
+        "dscore_gap": -7.4,
         "raw_dscore": 43.9,
         "adj_dscore": 50.9,
         "dwar": -0.06,
@@ -5497,8 +5497,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 52.9,
-        "dscore_gap": -4.8,
+        "predicted_dscore": 53.0,
+        "dscore_gap": -4.9,
         "raw_dscore": 41.1,
         "adj_dscore": 48.1,
         "dwar": -0.27,
@@ -5620,8 +5620,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 52.8,
-        "dscore_gap": -6.2,
+        "predicted_dscore": 52.7,
+        "dscore_gap": -6.1,
         "raw_dscore": 39.6,
         "adj_dscore": 46.6,
         "dwar": -0.34,
@@ -5661,8 +5661,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 50.9,
-        "dscore_gap": -4.4,
+        "predicted_dscore": 51.0,
+        "dscore_gap": -4.5,
         "raw_dscore": 39.5,
         "adj_dscore": 46.5,
         "dwar": -0.37,
@@ -5948,8 +5948,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 59.1,
-        "dscore_gap": -31.4,
+        "predicted_dscore": 59.0,
+        "dscore_gap": -31.3,
         "raw_dscore": 20.7,
         "adj_dscore": 27.7,
         "dwar": -1.44,
@@ -6073,8 +6073,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 48.9,
-        "dscore_gap": 42.9,
+        "predicted_dscore": 48.8,
+        "dscore_gap": 43.0,
         "raw_dscore": 88.8,
         "adj_dscore": 91.8,
         "dwar": 2.68,
@@ -6114,8 +6114,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 48.6,
-        "dscore_gap": 42.3,
+        "predicted_dscore": 48.7,
+        "dscore_gap": 42.2,
         "raw_dscore": 87.9,
         "adj_dscore": 90.9,
         "dwar": 2.53,
@@ -6401,8 +6401,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 40.7,
-        "dscore_gap": 14.8,
+        "predicted_dscore": 40.6,
+        "dscore_gap": 14.9,
         "raw_dscore": 52.5,
         "adj_dscore": 55.5,
         "dwar": 0.71,
@@ -6647,8 +6647,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 41.2,
-        "dscore_gap": 10.7,
+        "predicted_dscore": 41.3,
+        "dscore_gap": 10.6,
         "raw_dscore": 48.9,
         "adj_dscore": 51.9,
         "dwar": 0.41,
@@ -6893,8 +6893,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 51.4,
-        "dscore_gap": -3.7,
+        "predicted_dscore": 51.5,
+        "dscore_gap": -3.8,
         "raw_dscore": 44.7,
         "adj_dscore": 47.7,
         "dwar": 0.42,
@@ -6975,8 +6975,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 41.3,
-        "dscore_gap": 6.1,
+        "predicted_dscore": 41.4,
+        "dscore_gap": 6.0,
         "raw_dscore": 44.4,
         "adj_dscore": 47.4,
         "dwar": 0.34,
@@ -7180,8 +7180,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 42.5,
-        "dscore_gap": 1.4,
+        "predicted_dscore": 42.4,
+        "dscore_gap": 1.5,
         "raw_dscore": 40.9,
         "adj_dscore": 43.9,
         "dwar": -0.05,
@@ -7467,8 +7467,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 46.0,
-        "dscore_gap": -4.9,
+        "predicted_dscore": 46.1,
+        "dscore_gap": -5.0,
         "raw_dscore": 38.1,
         "adj_dscore": 41.1,
         "dwar": -0.14,
@@ -7713,8 +7713,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 42.1,
-        "dscore_gap": -4.0,
+        "predicted_dscore": 42.0,
+        "dscore_gap": -3.9,
         "raw_dscore": 35.1,
         "adj_dscore": 38.1,
         "dwar": -0.21,
@@ -8000,8 +8000,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 49.1,
-        "dscore_gap": -18.7,
+        "predicted_dscore": 49.2,
+        "dscore_gap": -18.8,
         "raw_dscore": 27.4,
         "adj_dscore": 30.4,
         "dwar": -0.58,
@@ -8412,8 +8412,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 47.2,
-        "dscore_gap": 32.5,
+        "predicted_dscore": 47.1,
+        "dscore_gap": 32.6,
         "raw_dscore": 77.7,
         "adj_dscore": 79.7,
         "dwar": 1.15,
@@ -8617,8 +8617,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 43.2,
-        "dscore_gap": 18.0,
+        "predicted_dscore": 43.3,
+        "dscore_gap": 17.9,
         "raw_dscore": 59.2,
         "adj_dscore": 61.2,
         "dwar": 0.34,
@@ -8822,8 +8822,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 52.6,
-        "dscore_gap": 5.7,
+        "predicted_dscore": 52.5,
+        "dscore_gap": 5.8,
         "raw_dscore": 56.3,
         "adj_dscore": 58.3,
         "dwar": 0.23,
@@ -9068,8 +9068,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 53.9,
-        "dscore_gap": 0.9,
+        "predicted_dscore": 53.8,
+        "dscore_gap": 1.0,
         "raw_dscore": 52.8,
         "adj_dscore": 54.8,
         "dwar": 0.08,
@@ -9232,8 +9232,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 45.4,
-        "dscore_gap": 5.7,
+        "predicted_dscore": 45.5,
+        "dscore_gap": 5.6,
         "raw_dscore": 49.1,
         "adj_dscore": 51.1,
         "dwar": -0.07,
@@ -9519,8 +9519,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 49.8,
-        "dscore_gap": -1.5,
+        "predicted_dscore": 49.7,
+        "dscore_gap": -1.4,
         "raw_dscore": 46.3,
         "adj_dscore": 48.3,
         "dwar": -0.19,
@@ -9642,8 +9642,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 53.9,
-        "dscore_gap": -6.8,
+        "predicted_dscore": 53.8,
+        "dscore_gap": -6.7,
         "raw_dscore": 45.1,
         "adj_dscore": 47.1,
         "dwar": -0.23,
@@ -9724,8 +9724,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 51.8,
-        "dscore_gap": -6.7,
+        "predicted_dscore": 51.7,
+        "dscore_gap": -6.6,
         "raw_dscore": 43.1,
         "adj_dscore": 45.1,
         "dwar": -0.34,
@@ -9970,8 +9970,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 51.8,
-        "dscore_gap": -12.7,
+        "predicted_dscore": 51.9,
+        "dscore_gap": -12.8,
         "raw_dscore": 37.1,
         "adj_dscore": 39.1,
         "dwar": -0.6,
@@ -10093,8 +10093,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 44.8,
-        "dscore_gap": -9.4,
+        "predicted_dscore": 44.7,
+        "dscore_gap": -9.3,
         "raw_dscore": 33.4,
         "adj_dscore": 35.4,
         "dwar": -0.73,
@@ -10134,8 +10134,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 48.2,
-        "dscore_gap": -15.3,
+        "predicted_dscore": 48.1,
+        "dscore_gap": -15.2,
         "raw_dscore": 30.9,
         "adj_dscore": 32.9,
         "dwar": -0.83,
@@ -10216,8 +10216,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 48.2,
-        "dscore_gap": -16.4,
+        "predicted_dscore": 48.1,
+        "dscore_gap": -16.3,
         "raw_dscore": 29.8,
         "adj_dscore": 31.8,
         "dwar": -0.88,
@@ -10257,8 +10257,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 51.8,
-        "dscore_gap": -20.4,
+        "predicted_dscore": 51.9,
+        "dscore_gap": -20.5,
         "raw_dscore": 29.4,
         "adj_dscore": 31.4,
         "dwar": -0.92,
@@ -10505,8 +10505,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 33.1,
-        "dscore_gap": 50.9,
+        "predicted_dscore": 33.0,
+        "dscore_gap": 51.0,
         "raw_dscore": 91.0,
         "adj_dscore": 84.0,
         "dwar": 1.4,
@@ -10561,7 +10561,7 @@
         "position": "1B",
         "mlb_id": 665489,
         "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/665489/headshot/67/current",
-        "oaa": 4.0,
+        "oaa": 5.0,
         "drs": 10.0,
         "frv": 0.0,
         "arm_runs": 0.0,
@@ -10587,13 +10587,13 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 37.1,
-        "dscore_gap": 28.4,
-        "raw_dscore": 72.5,
-        "adj_dscore": 65.5,
-        "dwar": 0.78,
+        "predicted_dscore": 37.0,
+        "dscore_gap": 29.5,
+        "raw_dscore": 73.5,
+        "adj_dscore": 66.5,
+        "dwar": 0.84,
         "percentile": 95,
-        "description": "Guerrero Jr. ranks #3 among 40 qualified first bases in 2026, posting a elite D-Score of 65.5 \u2014 placing him in the 95th percentile. The Cutoff credits him with solid range (+4.0 OAA). DRS (+10.0) rates him higher, indicating contributions beyond range. His 0.78 D-WAR sits near replacement level."
+        "description": "Guerrero Jr. ranks #3 among 40 qualified first bases in 2026, posting a elite D-Score of 66.5 \u2014 placing him in the 95th percentile. The Cutoff credits him with solid range (+5.0 OAA). DRS (+10.0) confirms the picture. His 0.84 D-WAR sits near replacement level."
       },
       {
         "rank": 4,
@@ -10628,8 +10628,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 35.1,
-        "dscore_gap": 20.2,
+        "predicted_dscore": 35.2,
+        "dscore_gap": 20.1,
         "raw_dscore": 62.3,
         "adj_dscore": 55.3,
         "dwar": 0.43,
@@ -10720,6 +10720,47 @@
       },
       {
         "rank": 7,
+        "player": "Garc\u00eda Jr., Luis",
+        "team": "---",
+        "position": "1B",
+        "mlb_id": 671277,
+        "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/671277/headshot/67/current",
+        "oaa": 4.0,
+        "drs": 3.0,
+        "frv": 0.0,
+        "arm_runs": 0.0,
+        "block_runs": 0.0,
+        "cera_runs": 0.0,
+        "rsb_runs": 0.0,
+        "frp": 0.0,
+        "cs_pct": 0.0,
+        "cs": 0,
+        "sb": 0,
+        "pb": 0,
+        "wp": 0,
+        "dp_runs": 0.0,
+        "rpm_runs": 3.0,
+        "rgfp_runs": 0.0,
+        "innings": 327,
+        "sprint_speed": 26.3,
+        "hp_to_1b": 4.39,
+        "bolts": 0,
+        "pop_time_2b": 0.0,
+        "arm_strength_mph": 0.0,
+        "exchange_time": 0.0,
+        "jump_reaction": 0.0,
+        "jump_burst": 0.0,
+        "jump_route": 0.0,
+        "predicted_dscore": 33.0,
+        "dscore_gap": 15.6,
+        "raw_dscore": 55.6,
+        "adj_dscore": 48.6,
+        "dwar": 0.41,
+        "percentile": 85,
+        "description": "Garc\u00eda Jr. ranks #7 among 40 qualified first bases in 2026, posting a above-average D-Score of 48.6 \u2014 placing him in the 85th percentile. The Cutoff credits him with solid range (+4.0 OAA). DRS (+3.0) confirms the picture. His 0.41 D-WAR sits near replacement level."
+      },
+      {
+        "rank": 8,
         "player": "Goldschmidt, Paul",
         "team": "Yankees",
         "position": "1B",
@@ -10751,54 +10792,13 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 31.2,
-        "dscore_gap": 17.0,
+        "predicted_dscore": 31.1,
+        "dscore_gap": 17.1,
         "raw_dscore": 55.2,
         "adj_dscore": 48.2,
         "dwar": 0.48,
-        "percentile": 85,
-        "description": "Goldschmidt ranks #7 among 40 qualified first bases in 2026, posting a above-average D-Score of 48.2 \u2014 placing him in the 85th percentile. The Cutoff credits him with solid range (+6.0 OAA). DRS (+2.0) confirms the picture. His 0.48 D-WAR sits near replacement level."
-      },
-      {
-        "rank": 8,
-        "player": "Garc\u00eda Jr., Luis",
-        "team": "---",
-        "position": "1B",
-        "mlb_id": 671277,
-        "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/671277/headshot/67/current",
-        "oaa": 3.0,
-        "drs": 3.0,
-        "frv": 0.0,
-        "arm_runs": 0.0,
-        "block_runs": 0.0,
-        "cera_runs": 0.0,
-        "rsb_runs": 0.0,
-        "frp": 0.0,
-        "cs_pct": 0.0,
-        "cs": 0,
-        "sb": 0,
-        "pb": 0,
-        "wp": 0,
-        "dp_runs": 0.0,
-        "rpm_runs": 3.0,
-        "rgfp_runs": 0.0,
-        "innings": 327,
-        "sprint_speed": 26.3,
-        "hp_to_1b": 4.39,
-        "bolts": 0,
-        "pop_time_2b": 0.0,
-        "arm_strength_mph": 0.0,
-        "exchange_time": 0.0,
-        "jump_reaction": 0.0,
-        "jump_burst": 0.0,
-        "jump_route": 0.0,
-        "predicted_dscore": 33.1,
-        "dscore_gap": 14.5,
-        "raw_dscore": 54.6,
-        "adj_dscore": 47.6,
-        "dwar": 0.35,
         "percentile": 82,
-        "description": "Garc\u00eda Jr. ranks #8 among 40 qualified first bases in 2026, posting a above-average D-Score of 47.6 \u2014 placing him in the 82th percentile. The Cutoff credits him with solid range (+3.0 OAA). DRS (+3.0) confirms the picture. His 0.35 D-WAR sits near replacement level."
+        "description": "Goldschmidt ranks #8 among 40 qualified first bases in 2026, posting a above-average D-Score of 48.2 \u2014 placing him in the 82th percentile. The Cutoff credits him with solid range (+6.0 OAA). DRS (+2.0) confirms the picture. His 0.48 D-WAR sits near replacement level."
       },
       {
         "rank": 9,
@@ -10833,8 +10833,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 35.9,
-        "dscore_gap": 10.5,
+        "predicted_dscore": 35.8,
+        "dscore_gap": 10.6,
         "raw_dscore": 53.4,
         "adj_dscore": 46.4,
         "dwar": 0.07,
@@ -10848,7 +10848,7 @@
         "position": "1B",
         "mlb_id": 671277,
         "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/671277/headshot/67/current",
-        "oaa": 3.0,
+        "oaa": 4.0,
         "drs": 2.0,
         "frv": 0.0,
         "arm_runs": 0.0,
@@ -10874,13 +10874,13 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 39.2,
-        "dscore_gap": 6.0,
-        "raw_dscore": 52.2,
-        "adj_dscore": 45.2,
-        "dwar": 0.29,
+        "predicted_dscore": 39.1,
+        "dscore_gap": 7.1,
+        "raw_dscore": 53.2,
+        "adj_dscore": 46.2,
+        "dwar": 0.36,
         "percentile": 78,
-        "description": "Garc\u00eda Jr. ranks #10 among 40 qualified first bases in 2026, posting a above-average D-Score of 45.2 \u2014 placing him in the 78th percentile. The Cutoff credits him with solid range (+3.0 OAA). DRS (+2.0) confirms the picture. His 0.29 D-WAR sits near replacement level."
+        "description": "Garc\u00eda Jr. ranks #10 among 40 qualified first bases in 2026, posting a above-average D-Score of 46.2 \u2014 placing him in the 78th percentile. The Cutoff credits him with solid range (+4.0 OAA). DRS (+2.0) confirms the picture. His 0.36 D-WAR sits near replacement level."
       },
       {
         "rank": 11,
@@ -10915,8 +10915,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 39.0,
-        "dscore_gap": 4.8,
+        "predicted_dscore": 39.1,
+        "dscore_gap": 4.7,
         "raw_dscore": 50.8,
         "adj_dscore": 43.8,
         "dwar": 0.31,
@@ -10956,8 +10956,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 38.2,
-        "dscore_gap": 4.0,
+        "predicted_dscore": 38.1,
+        "dscore_gap": 4.1,
         "raw_dscore": 49.2,
         "adj_dscore": 42.2,
         "dwar": 0.11,
@@ -10966,47 +10966,6 @@
       },
       {
         "rank": 13,
-        "player": "Tawa, Tim",
-        "team": "D-backs",
-        "position": "1B",
-        "mlb_id": 694374,
-        "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/694374/headshot/67/current",
-        "oaa": 2.0,
-        "drs": 1.0,
-        "frv": 0.0,
-        "arm_runs": 0.0,
-        "block_runs": 0.0,
-        "cera_runs": 0.0,
-        "rsb_runs": 0.0,
-        "frp": 0.0,
-        "cs_pct": 0.0,
-        "cs": 0,
-        "sb": 0,
-        "pb": 0,
-        "wp": 0,
-        "dp_runs": 0.0,
-        "rpm_runs": 3.0,
-        "rgfp_runs": -1.0,
-        "innings": 443,
-        "sprint_speed": 27.6,
-        "hp_to_1b": 4.48,
-        "bolts": 0,
-        "pop_time_2b": 0.0,
-        "arm_strength_mph": 0.0,
-        "exchange_time": 0.0,
-        "jump_reaction": 0.0,
-        "jump_burst": 0.0,
-        "jump_route": 0.0,
-        "predicted_dscore": 33.9,
-        "dscore_gap": 7.9,
-        "raw_dscore": 48.8,
-        "adj_dscore": 41.8,
-        "dwar": 0.18,
-        "percentile": 70,
-        "description": "Tawa ranks #13 among 40 qualified first bases in 2026, posting a average D-Score of 41.8 \u2014 placing him in the 70th percentile. The Cutoff credits him with average range (2.0 OAA). DRS (+1.0) confirms the picture. His 0.18 D-WAR sits near replacement level."
-      },
-      {
-        "rank": 14,
         "player": "Young, Jared",
         "team": "Mets",
         "position": "1B",
@@ -11038,13 +10997,54 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 35.6,
-        "dscore_gap": 5.6,
+        "predicted_dscore": 35.7,
+        "dscore_gap": 5.5,
         "raw_dscore": 48.2,
         "adj_dscore": 41.2,
         "dwar": 0.04,
+        "percentile": 70,
+        "description": "Young ranks #13 among 40 qualified first bases in 2026, posting a average D-Score of 41.2 \u2014 placing him in the 70th percentile. The Cutoff credits him with below-average range (-1.0 OAA). DRS (+2.0) confirms the picture. His 0.04 D-WAR sits near replacement level."
+      },
+      {
+        "rank": 14,
+        "player": "Tawa, Tim",
+        "team": "D-backs",
+        "position": "1B",
+        "mlb_id": 694374,
+        "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/694374/headshot/67/current",
+        "oaa": 1.0,
+        "drs": 1.0,
+        "frv": 0.0,
+        "arm_runs": 0.0,
+        "block_runs": 0.0,
+        "cera_runs": 0.0,
+        "rsb_runs": 0.0,
+        "frp": 0.0,
+        "cs_pct": 0.0,
+        "cs": 0,
+        "sb": 0,
+        "pb": 0,
+        "wp": 0,
+        "dp_runs": 0.0,
+        "rpm_runs": 3.0,
+        "rgfp_runs": -1.0,
+        "innings": 443,
+        "sprint_speed": 27.6,
+        "hp_to_1b": 4.48,
+        "bolts": 0,
+        "pop_time_2b": 0.0,
+        "arm_strength_mph": 0.0,
+        "exchange_time": 0.0,
+        "jump_reaction": 0.0,
+        "jump_burst": 0.0,
+        "jump_route": 0.0,
+        "predicted_dscore": 34.0,
+        "dscore_gap": 6.8,
+        "raw_dscore": 47.8,
+        "adj_dscore": 40.8,
+        "dwar": 0.12,
         "percentile": 68,
-        "description": "Young ranks #14 among 40 qualified first bases in 2026, posting a average D-Score of 41.2 \u2014 placing him in the 68th percentile. The Cutoff credits him with below-average range (-1.0 OAA). DRS (+2.0) confirms the picture. His 0.04 D-WAR sits near replacement level."
+        "description": "Tawa ranks #14 among 40 qualified first bases in 2026, posting a average D-Score of 40.8 \u2014 placing him in the 68th percentile. The Cutoff credits him with average range (1.0 OAA). DRS (+1.0) confirms the picture. His 0.12 D-WAR sits near replacement level."
       },
       {
         "rank": 15,
@@ -11079,8 +11079,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 43.5,
-        "dscore_gap": -2.7,
+        "predicted_dscore": 43.6,
+        "dscore_gap": -2.8,
         "raw_dscore": 47.8,
         "adj_dscore": 40.8,
         "dwar": 0.12,
@@ -11120,8 +11120,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 35.9,
-        "dscore_gap": 3.7,
+        "predicted_dscore": 36.0,
+        "dscore_gap": 3.6,
         "raw_dscore": 46.6,
         "adj_dscore": 39.6,
         "dwar": -0.16,
@@ -11130,12 +11130,53 @@
       },
       {
         "rank": 17,
+        "player": "Garc\u00eda Jr., Luis",
+        "team": "---",
+        "position": "1B",
+        "mlb_id": 671277,
+        "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/671277/headshot/67/current",
+        "oaa": 4.0,
+        "drs": -1.0,
+        "frv": 0.0,
+        "arm_runs": 0.0,
+        "block_runs": 0.0,
+        "cera_runs": 0.0,
+        "rsb_runs": 0.0,
+        "frp": 0.0,
+        "cs_pct": 0.0,
+        "cs": 0,
+        "sb": 0,
+        "pb": 0,
+        "wp": 0,
+        "dp_runs": 0.0,
+        "rpm_runs": 3.0,
+        "rgfp_runs": 0.0,
+        "innings": 659,
+        "sprint_speed": 26.3,
+        "hp_to_1b": 4.39,
+        "bolts": 0,
+        "pop_time_2b": 0.0,
+        "arm_strength_mph": 0.0,
+        "exchange_time": 0.0,
+        "jump_reaction": 0.0,
+        "jump_burst": 0.0,
+        "jump_route": 0.0,
+        "predicted_dscore": 36.1,
+        "dscore_gap": 2.9,
+        "raw_dscore": 46.0,
+        "adj_dscore": 39.0,
+        "dwar": 0.2,
+        "percentile": 60,
+        "description": "Garc\u00eda Jr. ranks #17 among 40 qualified first bases in 2026, posting a average D-Score of 39.0 \u2014 placing him in the 60th percentile. The Cutoff credits him with solid range (+4.0 OAA). DRS (-1.0) confirms the picture. His 0.2 D-WAR sits near replacement level."
+      },
+      {
+        "rank": 18,
         "player": "Alonso, Pete",
         "team": "Orioles",
         "position": "1B",
         "mlb_id": 624413,
         "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/624413/headshot/67/current",
-        "oaa": 2.0,
+        "oaa": 1.0,
         "drs": 0.0,
         "frv": 0.0,
         "arm_runs": 0.0,
@@ -11162,15 +11203,15 @@
         "jump_burst": 0.0,
         "jump_route": 0.0,
         "predicted_dscore": 40.6,
-        "dscore_gap": -1.2,
-        "raw_dscore": 46.4,
-        "adj_dscore": 39.4,
-        "dwar": 0.13,
-        "percentile": 60,
-        "description": "Alonso ranks #17 among 40 qualified first bases in 2026, posting a average D-Score of 39.4 \u2014 placing him in the 60th percentile. The Cutoff credits him with average range (2.0 OAA). DRS data is pending for the early 2026 season. His 0.13 D-WAR sits near replacement level."
+        "dscore_gap": -2.2,
+        "raw_dscore": 45.4,
+        "adj_dscore": 38.4,
+        "dwar": 0.06,
+        "percentile": 57,
+        "description": "Alonso ranks #18 among 40 qualified first bases in 2026, posting a average D-Score of 38.4 \u2014 placing him in the 57th percentile. The Cutoff credits him with average range (1.0 OAA). DRS data is pending for the early 2026 season. His 0.06 D-WAR sits near replacement level."
       },
       {
-        "rank": 18,
+        "rank": 19,
         "player": "Contreras, Willson",
         "team": "Red Sox",
         "position": "1B",
@@ -11202,54 +11243,13 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 37.9,
-        "dscore_gap": 0.5,
+        "predicted_dscore": 38.0,
+        "dscore_gap": 0.4,
         "raw_dscore": 45.4,
         "adj_dscore": 38.4,
         "dwar": 0.06,
-        "percentile": 57,
-        "description": "Contreras ranks #18 among 40 qualified first bases in 2026, posting a average D-Score of 38.4 \u2014 placing him in the 57th percentile. The Cutoff credits him with average range (1.0 OAA). DRS data is pending for the early 2026 season. His 0.06 D-WAR sits near replacement level."
-      },
-      {
-        "rank": 19,
-        "player": "Garc\u00eda Jr., Luis",
-        "team": "---",
-        "position": "1B",
-        "mlb_id": 671277,
-        "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/671277/headshot/67/current",
-        "oaa": 3.0,
-        "drs": -1.0,
-        "frv": 0.0,
-        "arm_runs": 0.0,
-        "block_runs": 0.0,
-        "cera_runs": 0.0,
-        "rsb_runs": 0.0,
-        "frp": 0.0,
-        "cs_pct": 0.0,
-        "cs": 0,
-        "sb": 0,
-        "pb": 0,
-        "wp": 0,
-        "dp_runs": 0.0,
-        "rpm_runs": 3.0,
-        "rgfp_runs": 0.0,
-        "innings": 659,
-        "sprint_speed": 26.3,
-        "hp_to_1b": 4.39,
-        "bolts": 0,
-        "pop_time_2b": 0.0,
-        "arm_strength_mph": 0.0,
-        "exchange_time": 0.0,
-        "jump_reaction": 0.0,
-        "jump_burst": 0.0,
-        "jump_route": 0.0,
-        "predicted_dscore": 36.2,
-        "dscore_gap": 1.8,
-        "raw_dscore": 45.0,
-        "adj_dscore": 38.0,
-        "dwar": 0.14,
         "percentile": 55,
-        "description": "Garc\u00eda Jr. ranks #19 among 40 qualified first bases in 2026, posting a average D-Score of 38.0 \u2014 placing him in the 55th percentile. The Cutoff credits him with solid range (+3.0 OAA). DRS (-1.0) confirms the picture. His 0.14 D-WAR sits near replacement level."
+        "description": "Contreras ranks #19 among 40 qualified first bases in 2026, posting a average D-Score of 38.4 \u2014 placing him in the 55th percentile. The Cutoff credits him with average range (1.0 OAA). DRS data is pending for the early 2026 season. His 0.06 D-WAR sits near replacement level."
       },
       {
         "rank": 20,
@@ -11284,8 +11284,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 38.9,
-        "dscore_gap": -3.1,
+        "predicted_dscore": 38.8,
+        "dscore_gap": -3.0,
         "raw_dscore": 42.8,
         "adj_dscore": 35.8,
         "dwar": -0.2,
@@ -11325,8 +11325,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 44.2,
-        "dscore_gap": -9.6,
+        "predicted_dscore": 44.3,
+        "dscore_gap": -9.7,
         "raw_dscore": 41.6,
         "adj_dscore": 34.6,
         "dwar": 0.02,
@@ -11407,8 +11407,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 47.4,
-        "dscore_gap": -14.8,
+        "predicted_dscore": 47.5,
+        "dscore_gap": -14.9,
         "raw_dscore": 39.6,
         "adj_dscore": 32.6,
         "dwar": -0.11,
@@ -11530,8 +11530,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 33.6,
-        "dscore_gap": -5.0,
+        "predicted_dscore": 33.7,
+        "dscore_gap": -5.1,
         "raw_dscore": 35.6,
         "adj_dscore": 28.6,
         "dwar": -0.36,
@@ -11612,8 +11612,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 35.9,
-        "dscore_gap": -7.5,
+        "predicted_dscore": 35.8,
+        "dscore_gap": -7.4,
         "raw_dscore": 35.4,
         "adj_dscore": 28.4,
         "dwar": -0.57,
@@ -11663,47 +11663,6 @@
       },
       {
         "rank": 30,
-        "player": "Murakami, Munetaka",
-        "team": "White Sox",
-        "position": "1B",
-        "mlb_id": 808959,
-        "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/808959/headshot/67/current",
-        "oaa": 0.0,
-        "drs": -4.0,
-        "frv": 0.0,
-        "arm_runs": 0.0,
-        "block_runs": 0.0,
-        "cera_runs": 0.0,
-        "rsb_runs": 0.0,
-        "frp": 0.0,
-        "cs_pct": 0.0,
-        "cs": 0,
-        "sb": 0,
-        "pb": 0,
-        "wp": 0,
-        "dp_runs": 0.0,
-        "rpm_runs": -5.0,
-        "rgfp_runs": 1.0,
-        "innings": 1030,
-        "sprint_speed": 26.8,
-        "hp_to_1b": 4.4,
-        "bolts": 0,
-        "pop_time_2b": 0.0,
-        "arm_strength_mph": 0.0,
-        "exchange_time": 0.0,
-        "jump_reaction": 0.0,
-        "jump_burst": 0.0,
-        "jump_route": 0.0,
-        "predicted_dscore": 39.9,
-        "dscore_gap": -12.2,
-        "raw_dscore": 34.7,
-        "adj_dscore": 27.7,
-        "dwar": -0.21,
-        "percentile": 28,
-        "description": "Murakami ranks #30 among 40 qualified first bases in 2026, posting a below-average D-Score of 27.7 \u2014 placing him in the 28th percentile. The Cutoff credits him with average range (0.0 OAA). DRS (-4.0) confirms the picture. His -0.21 D-WAR sits near replacement level."
-      },
-      {
-        "rank": 31,
         "player": "Horwitz, Spencer",
         "team": "Pirates",
         "position": "1B",
@@ -11735,13 +11694,54 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 33.9,
-        "dscore_gap": -6.3,
+        "predicted_dscore": 33.8,
+        "dscore_gap": -6.2,
         "raw_dscore": 34.6,
         "adj_dscore": 27.6,
         "dwar": -0.42,
+        "percentile": 28,
+        "description": "Horwitz ranks #30 among 40 qualified first bases in 2026, posting a below-average D-Score of 27.6 \u2014 placing him in the 28th percentile. The Cutoff credits him with below-average range (-5.0 OAA). DRS (-2.0) confirms the picture. His -0.42 D-WAR sits near replacement level."
+      },
+      {
+        "rank": 31,
+        "player": "Murakami, Munetaka",
+        "team": "White Sox",
+        "position": "1B",
+        "mlb_id": 808959,
+        "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/808959/headshot/67/current",
+        "oaa": -1.0,
+        "drs": -4.0,
+        "frv": 0.0,
+        "arm_runs": 0.0,
+        "block_runs": 0.0,
+        "cera_runs": 0.0,
+        "rsb_runs": 0.0,
+        "frp": 0.0,
+        "cs_pct": 0.0,
+        "cs": 0,
+        "sb": 0,
+        "pb": 0,
+        "wp": 0,
+        "dp_runs": 0.0,
+        "rpm_runs": -5.0,
+        "rgfp_runs": 1.0,
+        "innings": 1030,
+        "sprint_speed": 26.8,
+        "hp_to_1b": 4.4,
+        "bolts": 0,
+        "pop_time_2b": 0.0,
+        "arm_strength_mph": 0.0,
+        "exchange_time": 0.0,
+        "jump_reaction": 0.0,
+        "jump_burst": 0.0,
+        "jump_route": 0.0,
+        "predicted_dscore": 40.0,
+        "dscore_gap": -13.3,
+        "raw_dscore": 33.7,
+        "adj_dscore": 26.7,
+        "dwar": -0.27,
         "percentile": 25,
-        "description": "Horwitz ranks #31 among 40 qualified first bases in 2026, posting a below-average D-Score of 27.6 \u2014 placing him in the 25th percentile. The Cutoff credits him with below-average range (-5.0 OAA). DRS (-2.0) confirms the picture. His -0.42 D-WAR sits near replacement level."
+        "description": "Murakami ranks #31 among 40 qualified first bases in 2026, posting a below-average D-Score of 26.7 \u2014 placing him in the 25th percentile. The Cutoff credits him with below-average range (-1.0 OAA). DRS (-4.0) confirms the picture. His -0.27 D-WAR sits near replacement level."
       },
       {
         "rank": 32,
@@ -11776,8 +11776,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 45.2,
-        "dscore_gap": -19.3,
+        "predicted_dscore": 45.3,
+        "dscore_gap": -19.4,
         "raw_dscore": 32.9,
         "adj_dscore": 25.9,
         "dwar": -0.13,
@@ -11817,8 +11817,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 32.9,
-        "dscore_gap": -7.2,
+        "predicted_dscore": 33.0,
+        "dscore_gap": -7.3,
         "raw_dscore": 32.7,
         "adj_dscore": 25.7,
         "dwar": -0.34,
@@ -11899,8 +11899,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 35.0,
-        "dscore_gap": -11.3,
+        "predicted_dscore": 35.1,
+        "dscore_gap": -11.4,
         "raw_dscore": 30.7,
         "adj_dscore": 23.7,
         "dwar": -0.46,
@@ -11940,8 +11940,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 34.8,
-        "dscore_gap": -13.7,
+        "predicted_dscore": 34.9,
+        "dscore_gap": -13.8,
         "raw_dscore": 28.1,
         "adj_dscore": 21.1,
         "dwar": -0.73,
@@ -11981,8 +11981,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 38.7,
-        "dscore_gap": -18.0,
+        "predicted_dscore": 38.8,
+        "dscore_gap": -18.1,
         "raw_dscore": 27.7,
         "adj_dscore": 20.7,
         "dwar": -0.65,
@@ -12022,8 +12022,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 40.6,
-        "dscore_gap": -24.9,
+        "predicted_dscore": 40.7,
+        "dscore_gap": -25.0,
         "raw_dscore": 22.7,
         "adj_dscore": 15.7,
         "dwar": -0.47,
@@ -12104,8 +12104,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 34.5,
-        "dscore_gap": -34.5,
+        "predicted_dscore": 34.4,
+        "dscore_gap": -34.4,
         "raw_dscore": 2.5,
         "adj_dscore": 0.0,
         "dwar": -1.45,
@@ -12229,8 +12229,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 47.0,
-        "dscore_gap": 34.5,
+        "predicted_dscore": 46.9,
+        "dscore_gap": 34.6,
         "raw_dscore": 73.5,
         "adj_dscore": 81.5,
         "dwar": 0.95,
@@ -12270,8 +12270,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 50.4,
-        "dscore_gap": 29.2,
+        "predicted_dscore": 50.5,
+        "dscore_gap": 29.1,
         "raw_dscore": 71.6,
         "adj_dscore": 79.6,
         "dwar": 0.95,
@@ -12393,8 +12393,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 49.3,
-        "dscore_gap": 26.7,
+        "predicted_dscore": 49.4,
+        "dscore_gap": 26.6,
         "raw_dscore": 68.0,
         "adj_dscore": 76.0,
         "dwar": 1.26,
@@ -12680,8 +12680,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 46.4,
-        "dscore_gap": 19.7,
+        "predicted_dscore": 46.3,
+        "dscore_gap": 19.8,
         "raw_dscore": 58.1,
         "adj_dscore": 66.1,
         "dwar": 0.63,
@@ -12926,8 +12926,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 46.2,
-        "dscore_gap": 9.9,
+        "predicted_dscore": 46.1,
+        "dscore_gap": 10.0,
         "raw_dscore": 48.1,
         "adj_dscore": 56.1,
         "dwar": -0.11,
@@ -13008,8 +13008,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 46.4,
-        "dscore_gap": 9.0,
+        "predicted_dscore": 46.3,
+        "dscore_gap": 9.1,
         "raw_dscore": 47.4,
         "adj_dscore": 55.4,
         "dwar": 0.53,
@@ -13090,8 +13090,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 44.7,
-        "dscore_gap": 10.2,
+        "predicted_dscore": 44.6,
+        "dscore_gap": 10.3,
         "raw_dscore": 46.9,
         "adj_dscore": 54.9,
         "dwar": -0.21,
@@ -13172,8 +13172,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 45.5,
-        "dscore_gap": 7.8,
+        "predicted_dscore": 45.4,
+        "dscore_gap": 7.9,
         "raw_dscore": 45.3,
         "adj_dscore": 53.3,
         "dwar": -0.53,
@@ -13213,8 +13213,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 46.9,
-        "dscore_gap": 6.3,
+        "predicted_dscore": 46.8,
+        "dscore_gap": 6.4,
         "raw_dscore": 45.2,
         "adj_dscore": 53.2,
         "dwar": 0.06,
@@ -13418,8 +13418,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 50.0,
-        "dscore_gap": -0.9,
+        "predicted_dscore": 50.1,
+        "dscore_gap": -1.0,
         "raw_dscore": 41.1,
         "adj_dscore": 49.1,
         "dwar": -0.11,
@@ -13500,8 +13500,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 47.3,
-        "dscore_gap": 0.8,
+        "predicted_dscore": 47.2,
+        "dscore_gap": 0.9,
         "raw_dscore": 40.1,
         "adj_dscore": 48.1,
         "dwar": -0.11,
@@ -13623,8 +13623,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 48.8,
-        "dscore_gap": -4.2,
+        "predicted_dscore": 48.7,
+        "dscore_gap": -4.1,
         "raw_dscore": 36.6,
         "adj_dscore": 44.6,
         "dwar": -0.42,
@@ -13992,8 +13992,8 @@
         "jump_reaction": 0.0,
         "jump_burst": 0.0,
         "jump_route": 0.0,
-        "predicted_dscore": 46.5,
-        "dscore_gap": -12.9,
+        "predicted_dscore": 46.4,
+        "dscore_gap": -12.8,
         "raw_dscore": 25.6,
         "adj_dscore": 33.6,
         "dwar": -0.53,
@@ -14077,8 +14077,8 @@
       "jump_reaction": 0.0,
       "jump_burst": 0.0,
       "jump_route": 0.0,
-      "predicted_dscore": 48.9,
-      "dscore_gap": 42.9,
+      "predicted_dscore": 48.8,
+      "dscore_gap": 43.0,
       "raw_dscore": 88.8,
       "adj_dscore": 91.8,
       "dwar": 2.68,
@@ -14118,8 +14118,8 @@
       "jump_reaction": 0.0,
       "jump_burst": 0.0,
       "jump_route": 0.0,
-      "predicted_dscore": 48.6,
-      "dscore_gap": 42.3,
+      "predicted_dscore": 48.7,
+      "dscore_gap": 42.2,
       "raw_dscore": 87.9,
       "adj_dscore": 90.9,
       "dwar": 2.53,
@@ -14200,8 +14200,8 @@
       "jump_reaction": 0.0,
       "jump_burst": 0.0,
       "jump_route": 0.0,
-      "predicted_dscore": 54.0,
-      "dscore_gap": 30.2,
+      "predicted_dscore": 53.9,
+      "dscore_gap": 30.3,
       "raw_dscore": 77.2,
       "adj_dscore": 84.2,
       "dwar": 1.87,
@@ -14610,8 +14610,8 @@
       "jump_reaction": 0.0,
       "jump_burst": 0.0,
       "jump_route": 0.0,
-      "predicted_dscore": 33.1,
-      "dscore_gap": 50.9,
+      "predicted_dscore": 33.0,
+      "dscore_gap": 51.0,
       "raw_dscore": 91.0,
       "adj_dscore": 84.0,
       "dwar": 1.4,
@@ -14856,8 +14856,8 @@
       "jump_reaction": 0.0,
       "jump_burst": 0.0,
       "jump_route": 0.0,
-      "predicted_dscore": 49.3,
-      "dscore_gap": 26.7,
+      "predicted_dscore": 49.4,
+      "dscore_gap": 26.6,
       "raw_dscore": 68.0,
       "adj_dscore": 76.0,
       "dwar": 1.26,
@@ -14938,8 +14938,8 @@
       "jump_reaction": 0.0,
       "jump_burst": 0.0,
       "jump_route": 0.0,
-      "predicted_dscore": 47.2,
-      "dscore_gap": 32.5,
+      "predicted_dscore": 47.1,
+      "dscore_gap": 32.6,
       "raw_dscore": 77.7,
       "adj_dscore": 79.7,
       "dwar": 1.15,
@@ -15266,8 +15266,8 @@
       "jump_reaction": 0.0,
       "jump_burst": 0.0,
       "jump_route": 0.0,
-      "predicted_dscore": 47.0,
-      "dscore_gap": 34.5,
+      "predicted_dscore": 46.9,
+      "dscore_gap": 34.6,
       "raw_dscore": 73.5,
       "adj_dscore": 81.5,
       "dwar": 0.95,
@@ -15290,8 +15290,8 @@
       "sprint_speed": 28.3,
       "pa": 608,
       "b_score": 94.0,
-      "predicted_bscore": 55.3,
-      "bscore_gap": 38.7
+      "predicted_bscore": 55.2,
+      "bscore_gap": 38.8
     },
     {
       "rank": 2,
@@ -15307,8 +15307,8 @@
       "sprint_speed": 28.0,
       "pa": 544,
       "b_score": 92.8,
-      "predicted_bscore": 75.0,
-      "bscore_gap": 17.8
+      "predicted_bscore": 74.9,
+      "bscore_gap": 17.9
     },
     {
       "rank": 3,
@@ -15324,8 +15324,8 @@
       "sprint_speed": 30.1,
       "pa": 632,
       "b_score": 90.7,
-      "predicted_bscore": 81.1,
-      "bscore_gap": 9.6
+      "predicted_bscore": 81.0,
+      "bscore_gap": 9.7
     },
     {
       "rank": 4,
@@ -15341,8 +15341,8 @@
       "sprint_speed": 29.5,
       "pa": 726,
       "b_score": 90.7,
-      "predicted_bscore": 69.9,
-      "bscore_gap": 20.8
+      "predicted_bscore": 70.0,
+      "bscore_gap": 20.7
     },
     {
       "rank": 5,
@@ -15375,8 +15375,8 @@
       "sprint_speed": 28.3,
       "pa": 532,
       "b_score": 84.1,
-      "predicted_bscore": 87.0,
-      "bscore_gap": -2.9
+      "predicted_bscore": 86.8,
+      "bscore_gap": -2.7
     },
     {
       "rank": 7,
@@ -15392,8 +15392,8 @@
       "sprint_speed": 30.0,
       "pa": 596,
       "b_score": 82.4,
-      "predicted_bscore": 70.1,
-      "bscore_gap": 12.3
+      "predicted_bscore": 70.0,
+      "bscore_gap": 12.4
     },
     {
       "rank": 8,
@@ -15477,8 +15477,8 @@
       "sprint_speed": 28.3,
       "pa": 486,
       "b_score": 75.5,
-      "predicted_bscore": 49.7,
-      "bscore_gap": 25.8
+      "predicted_bscore": 49.6,
+      "bscore_gap": 25.9
     },
     {
       "rank": 13,
@@ -15494,8 +15494,8 @@
       "sprint_speed": 29.7,
       "pa": 671,
       "b_score": 73.1,
-      "predicted_bscore": 50.4,
-      "bscore_gap": 22.7
+      "predicted_bscore": 50.5,
+      "bscore_gap": 22.6
     },
     {
       "rank": 14,
@@ -15511,8 +15511,8 @@
       "sprint_speed": 29.5,
       "pa": 612,
       "b_score": 71.7,
-      "predicted_bscore": 86.1,
-      "bscore_gap": -14.4
+      "predicted_bscore": 85.9,
+      "bscore_gap": -14.2
     },
     {
       "rank": 15,
@@ -15528,8 +15528,8 @@
       "sprint_speed": 28.6,
       "pa": 704,
       "b_score": 71.5,
-      "predicted_bscore": 49.4,
-      "bscore_gap": 22.1
+      "predicted_bscore": 49.5,
+      "bscore_gap": 22.0
     },
     {
       "rank": 16,
@@ -15562,8 +15562,8 @@
       "sprint_speed": 28.5,
       "pa": 419,
       "b_score": 71.2,
-      "predicted_bscore": 84.8,
-      "bscore_gap": -13.6
+      "predicted_bscore": 84.5,
+      "bscore_gap": -13.3
     },
     {
       "rank": 18,
@@ -15596,8 +15596,8 @@
       "sprint_speed": 28.7,
       "pa": 654,
       "b_score": 66.6,
-      "predicted_bscore": 54.1,
-      "bscore_gap": 12.5
+      "predicted_bscore": 54.0,
+      "bscore_gap": 12.6
     },
     {
       "rank": 20,
@@ -15613,8 +15613,8 @@
       "sprint_speed": 28.9,
       "pa": 455,
       "b_score": 65.9,
-      "predicted_bscore": 54.7,
-      "bscore_gap": 11.2
+      "predicted_bscore": 54.5,
+      "bscore_gap": 11.4
     },
     {
       "rank": 21,
@@ -15630,8 +15630,8 @@
       "sprint_speed": 28.8,
       "pa": 435,
       "b_score": 64.5,
-      "predicted_bscore": 54.2,
-      "bscore_gap": 10.3
+      "predicted_bscore": 54.0,
+      "bscore_gap": 10.5
     },
     {
       "rank": 22,
@@ -15647,8 +15647,8 @@
       "sprint_speed": 29.9,
       "pa": 700,
       "b_score": 63.6,
-      "predicted_bscore": 50.8,
-      "bscore_gap": 12.8
+      "predicted_bscore": 50.9,
+      "bscore_gap": 12.7
     },
     {
       "rank": 23,
@@ -15681,8 +15681,8 @@
       "sprint_speed": 28.0,
       "pa": 456,
       "b_score": 62.6,
-      "predicted_bscore": 92.2,
-      "bscore_gap": -29.6
+      "predicted_bscore": 91.9,
+      "bscore_gap": -29.3
     },
     {
       "rank": 25,
@@ -15698,8 +15698,8 @@
       "sprint_speed": 27.7,
       "pa": 508,
       "b_score": 62.3,
-      "predicted_bscore": 56.3,
-      "bscore_gap": 6.0
+      "predicted_bscore": 56.2,
+      "bscore_gap": 6.1
     },
     {
       "rank": 26,
@@ -15732,8 +15732,8 @@
       "sprint_speed": 29.1,
       "pa": 471,
       "b_score": 61.9,
-      "predicted_bscore": 56.9,
-      "bscore_gap": 5.0
+      "predicted_bscore": 56.7,
+      "bscore_gap": 5.2
     },
     {
       "rank": 28,
@@ -15771,23 +15771,6 @@
     },
     {
       "rank": 30,
-      "player": "Ram\u00edrez, Pedro",
-      "team": "CHC",
-      "mlb_id": 699393,
-      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/699393/headshot/67/current",
-      "wbsr": 1.03,
-      "sb": 9,
-      "cs": 1,
-      "sb_success": 69.2,
-      "spd": 6.7,
-      "sprint_speed": 28.4,
-      "pa": 266,
-      "b_score": 60.4,
-      "predicted_bscore": 45.9,
-      "bscore_gap": 14.5
-    },
-    {
-      "rank": 31,
       "player": "Myers, Dane",
       "team": "CIN",
       "mlb_id": 667472,
@@ -15804,7 +15787,7 @@
       "bscore_gap": 18.3
     },
     {
-      "rank": 32,
+      "rank": 31,
       "player": "Walker, Jordan",
       "team": "STL",
       "mlb_id": 691023,
@@ -15817,8 +15800,25 @@
       "sprint_speed": 29.1,
       "pa": 667,
       "b_score": 59.8,
-      "predicted_bscore": 53.1,
-      "bscore_gap": 6.7
+      "predicted_bscore": 53.2,
+      "bscore_gap": 6.6
+    },
+    {
+      "rank": 32,
+      "player": "Edwards, Xavier",
+      "team": "MIA",
+      "mlb_id": 669364,
+      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/669364/headshot/67/current",
+      "wbsr": 1.11,
+      "sb": 21,
+      "cs": 5,
+      "sb_success": 72.4,
+      "spd": 5.8,
+      "sprint_speed": 28.3,
+      "pa": 595,
+      "b_score": 59.5,
+      "predicted_bscore": 54.6,
+      "bscore_gap": 4.9
     },
     {
       "rank": 33,
@@ -15839,20 +15839,20 @@
     },
     {
       "rank": 34,
-      "player": "Edwards, Xavier",
-      "team": "MIA",
-      "mlb_id": 669364,
-      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/669364/headshot/67/current",
-      "wbsr": 1.11,
-      "sb": 21,
+      "player": "Hoerner, Nico",
+      "team": "CHC",
+      "mlb_id": 663538,
+      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/663538/headshot/67/current",
+      "wbsr": 1.51,
+      "sb": 23,
       "cs": 5,
-      "sb_success": 72.4,
-      "spd": 5.8,
+      "sb_success": 74.2,
+      "spd": 4.4,
       "sprint_speed": 28.3,
-      "pa": 595,
-      "b_score": 59.5,
-      "predicted_bscore": 54.7,
-      "bscore_gap": 4.8
+      "pa": 689,
+      "b_score": 59.4,
+      "predicted_bscore": 53.3,
+      "bscore_gap": 6.1
     },
     {
       "rank": 35,
@@ -15873,23 +15873,6 @@
     },
     {
       "rank": 36,
-      "player": "Hoerner, Nico",
-      "team": "CHC",
-      "mlb_id": 663538,
-      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/663538/headshot/67/current",
-      "wbsr": 1.51,
-      "sb": 23,
-      "cs": 5,
-      "sb_success": 74.2,
-      "spd": 4.4,
-      "sprint_speed": 28.3,
-      "pa": 689,
-      "b_score": 59.4,
-      "predicted_bscore": 53.2,
-      "bscore_gap": 6.2
-    },
-    {
-      "rank": 37,
       "player": "Pe\u00f1a, Jeremy",
       "team": "HOU",
       "mlb_id": 665161,
@@ -15902,11 +15885,11 @@
       "sprint_speed": 29.3,
       "pa": 483,
       "b_score": 58.9,
-      "predicted_bscore": 45.1,
-      "bscore_gap": 13.8
+      "predicted_bscore": 45.0,
+      "bscore_gap": 13.9
     },
     {
-      "rank": 38,
+      "rank": 37,
       "player": "Meckler, Wade",
       "team": "LAA",
       "mlb_id": 685133,
@@ -15923,7 +15906,7 @@
       "bscore_gap": 19.0
     },
     {
-      "rank": 39,
+      "rank": 38,
       "player": "Arozarena, Randy",
       "team": "SEA",
       "mlb_id": 668227,
@@ -15940,7 +15923,7 @@
       "bscore_gap": -2.0
     },
     {
-      "rank": 40,
+      "rank": 39,
       "player": "Ewing, A.J.",
       "team": "NYM",
       "mlb_id": 805999,
@@ -15953,11 +15936,11 @@
       "sprint_speed": 29.4,
       "pa": 492,
       "b_score": 56.1,
-      "predicted_bscore": 69.7,
-      "bscore_gap": -13.6
+      "predicted_bscore": 69.6,
+      "bscore_gap": -13.5
     },
     {
-      "rank": 41,
+      "rank": 40,
       "player": "Reynolds, Bryan",
       "team": "PIT",
       "mlb_id": 668804,
@@ -15970,11 +15953,11 @@
       "sprint_speed": 28.2,
       "pa": 699,
       "b_score": 55.3,
-      "predicted_bscore": 36.0,
-      "bscore_gap": 19.3
+      "predicted_bscore": 36.1,
+      "bscore_gap": 19.2
     },
     {
-      "rank": 42,
+      "rank": 41,
       "player": "Turang, Brice",
       "team": "MIL",
       "mlb_id": 668930,
@@ -15991,7 +15974,7 @@
       "bscore_gap": 4.8
     },
     {
-      "rank": 43,
+      "rank": 42,
       "player": "Langford, Wyatt",
       "team": "TEX",
       "mlb_id": 694671,
@@ -16004,11 +15987,11 @@
       "sprint_speed": 28.2,
       "pa": 471,
       "b_score": 54.3,
-      "predicted_bscore": 52.0,
-      "bscore_gap": 2.3
+      "predicted_bscore": 51.9,
+      "bscore_gap": 2.4
     },
     {
-      "rank": 44,
+      "rank": 43,
       "player": "Clemens, Kody",
       "team": "MIN",
       "mlb_id": 665019,
@@ -16021,11 +16004,11 @@
       "sprint_speed": 28.0,
       "pa": 583,
       "b_score": 54.2,
-      "predicted_bscore": 40.5,
-      "bscore_gap": 13.7
+      "predicted_bscore": 40.4,
+      "bscore_gap": 13.8
     },
     {
-      "rank": 45,
+      "rank": 44,
       "player": "Keith, Colt",
       "team": "DET",
       "mlb_id": 690993,
@@ -16038,11 +16021,11 @@
       "sprint_speed": 28.1,
       "pa": 423,
       "b_score": 54.1,
-      "predicted_bscore": 33.2,
-      "bscore_gap": 20.9
+      "predicted_bscore": 33.1,
+      "bscore_gap": 21.0
     },
     {
-      "rank": 46,
+      "rank": 45,
       "player": "Schmitt, Casey",
       "team": "SFG",
       "mlb_id": 669477,
@@ -16055,11 +16038,11 @@
       "sprint_speed": 28.0,
       "pa": 409,
       "b_score": 54.0,
-      "predicted_bscore": 40.1,
-      "bscore_gap": 13.9
+      "predicted_bscore": 40.0,
+      "bscore_gap": 14.0
     },
     {
-      "rank": 47,
+      "rank": 46,
       "player": "Durbin, Caleb",
       "team": "BOS",
       "mlb_id": 702332,
@@ -16072,11 +16055,11 @@
       "sprint_speed": 27.9,
       "pa": 586,
       "b_score": 53.6,
-      "predicted_bscore": 55.7,
-      "bscore_gap": -2.1
+      "predicted_bscore": 55.6,
+      "bscore_gap": -2.0
     },
     {
-      "rank": 48,
+      "rank": 47,
       "player": "Arraez, Luis",
       "team": "2 Tms",
       "mlb_id": 650333,
@@ -16089,11 +16072,11 @@
       "sprint_speed": 26.8,
       "pa": 655,
       "b_score": 53.4,
-      "predicted_bscore": 37.5,
-      "bscore_gap": 15.9
+      "predicted_bscore": 37.6,
+      "bscore_gap": 15.8
     },
     {
-      "rank": 49,
+      "rank": 48,
       "player": "Bazzana, Travis",
       "team": "CLE",
       "mlb_id": 683953,
@@ -16106,11 +16089,11 @@
       "sprint_speed": 28.3,
       "pa": 517,
       "b_score": 53.1,
-      "predicted_bscore": 57.5,
-      "bscore_gap": -4.4
+      "predicted_bscore": 57.3,
+      "bscore_gap": -4.2
     },
     {
-      "rank": 50,
+      "rank": 49,
       "player": "Mart\u00ednez, Angel",
       "team": "CLE",
       "mlb_id": 682657,
@@ -16123,11 +16106,11 @@
       "sprint_speed": 27.6,
       "pa": 416,
       "b_score": 52.2,
-      "predicted_bscore": 46.4,
-      "bscore_gap": 5.8
+      "predicted_bscore": 46.2,
+      "bscore_gap": 6.0
     },
     {
-      "rank": 51,
+      "rank": 50,
       "player": "Trout, Mike",
       "team": "LAA",
       "mlb_id": 545361,
@@ -16142,6 +16125,23 @@
       "b_score": 52.0,
       "predicted_bscore": 43.7,
       "bscore_gap": 8.3
+    },
+    {
+      "rank": 51,
+      "player": "Buxton, Byron",
+      "team": "MIN",
+      "mlb_id": 621439,
+      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/621439/headshot/67/current",
+      "wbsr": 0.51,
+      "sb": 7,
+      "cs": 1,
+      "sb_success": 63.6,
+      "spd": 5.3,
+      "sprint_speed": 29.7,
+      "pa": 408,
+      "b_score": 51.2,
+      "predicted_bscore": 37.4,
+      "bscore_gap": 13.8
     },
     {
       "rank": 52,
@@ -16162,23 +16162,6 @@
     },
     {
       "rank": 53,
-      "player": "Buxton, Byron",
-      "team": "MIN",
-      "mlb_id": 621439,
-      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/621439/headshot/67/current",
-      "wbsr": 0.51,
-      "sb": 7,
-      "cs": 1,
-      "sb_success": 63.6,
-      "spd": 5.3,
-      "sprint_speed": 29.7,
-      "pa": 408,
-      "b_score": 51.2,
-      "predicted_bscore": 37.5,
-      "bscore_gap": 13.7
-    },
-    {
-      "rank": 54,
       "player": "Herrera, Iv\u00e1n",
       "team": "STL",
       "mlb_id": 671056,
@@ -16191,11 +16174,11 @@
       "sprint_speed": 26.1,
       "pa": 717,
       "b_score": 50.8,
-      "predicted_bscore": 34.5,
-      "bscore_gap": 16.3
+      "predicted_bscore": 34.6,
+      "bscore_gap": 16.2
     },
     {
-      "rank": 55,
+      "rank": 54,
       "player": "Volpe, Anthony",
       "team": "NYY",
       "mlb_id": 683011,
@@ -16212,7 +16195,7 @@
       "bscore_gap": -12.3
     },
     {
-      "rank": 56,
+      "rank": 55,
       "player": "DeLuca, Jonny",
       "team": "TBR",
       "mlb_id": 676356,
@@ -16225,11 +16208,11 @@
       "sprint_speed": 29.4,
       "pa": 370,
       "b_score": 50.6,
-      "predicted_bscore": 66.4,
-      "bscore_gap": -15.8
+      "predicted_bscore": 66.2,
+      "bscore_gap": -15.6
     },
     {
-      "rank": 57,
+      "rank": 56,
       "player": "DeLauter, Chase",
       "team": "CLE",
       "mlb_id": 800050,
@@ -16246,7 +16229,7 @@
       "bscore_gap": 9.3
     },
     {
-      "rank": 58,
+      "rank": 57,
       "player": "Alexander, Blaze",
       "team": "BAL",
       "mlb_id": 677942,
@@ -16263,7 +16246,7 @@
       "bscore_gap": -1.0
     },
     {
-      "rank": 59,
+      "rank": 58,
       "player": "Rocchio, Brayan",
       "team": "CLE",
       "mlb_id": 677587,
@@ -16280,7 +16263,7 @@
       "bscore_gap": -2.9
     },
     {
-      "rank": 60,
+      "rank": 59,
       "player": "Keaschall, Luke",
       "team": "MIN",
       "mlb_id": 807712,
@@ -16297,7 +16280,7 @@
       "bscore_gap": -6.7
     },
     {
-      "rank": 61,
+      "rank": 60,
       "player": "Bolte, Henry",
       "team": "ATH",
       "mlb_id": 703607,
@@ -16310,8 +16293,25 @@
       "sprint_speed": 30.5,
       "pa": 473,
       "b_score": 49.2,
-      "predicted_bscore": 67.7,
-      "bscore_gap": -18.5
+      "predicted_bscore": 67.5,
+      "bscore_gap": -18.3
+    },
+    {
+      "rank": 61,
+      "player": "Acu\u00f1a Jr., Ronald",
+      "team": "ATL",
+      "mlb_id": 660670,
+      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/660670/headshot/67/current",
+      "wbsr": 0.21,
+      "sb": 21,
+      "cs": 8,
+      "sb_success": 65.6,
+      "spd": 4.9,
+      "sprint_speed": 27.2,
+      "pa": 469,
+      "b_score": 48.4,
+      "predicted_bscore": 66.3,
+      "bscore_gap": -17.9
     },
     {
       "rank": 62,
@@ -16332,20 +16332,20 @@
     },
     {
       "rank": 63,
-      "player": "Acu\u00f1a Jr., Ronald",
-      "team": "ATL",
-      "mlb_id": 660670,
-      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/660670/headshot/67/current",
-      "wbsr": 0.21,
-      "sb": 21,
-      "cs": 8,
-      "sb_success": 65.6,
-      "spd": 4.9,
-      "sprint_speed": 27.2,
-      "pa": 469,
-      "b_score": 48.4,
-      "predicted_bscore": 66.4,
-      "bscore_gap": -18.0
+      "player": "Karros, Kyle",
+      "team": "COL",
+      "mlb_id": 691720,
+      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/691720/headshot/67/current",
+      "wbsr": 0.28,
+      "sb": 5,
+      "cs": 0,
+      "sb_success": 62.5,
+      "spd": 5.0,
+      "sprint_speed": 27.0,
+      "pa": 475,
+      "b_score": 48.3,
+      "predicted_bscore": 30.8,
+      "bscore_gap": 17.5
     },
     {
       "rank": 64,
@@ -16366,23 +16366,6 @@
     },
     {
       "rank": 65,
-      "player": "Karros, Kyle",
-      "team": "COL",
-      "mlb_id": 691720,
-      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/691720/headshot/67/current",
-      "wbsr": 0.28,
-      "sb": 5,
-      "cs": 0,
-      "sb_success": 62.5,
-      "spd": 5.0,
-      "sprint_speed": 27.0,
-      "pa": 475,
-      "b_score": 48.3,
-      "predicted_bscore": 30.8,
-      "bscore_gap": 17.5
-    },
-    {
-      "rank": 66,
       "player": "Antonacci, Sam",
       "team": "CHW",
       "mlb_id": 803011,
@@ -16395,8 +16378,25 @@
       "sprint_speed": 28.2,
       "pa": 557,
       "b_score": 48.0,
-      "predicted_bscore": 59.2,
-      "bscore_gap": -11.2
+      "predicted_bscore": 59.1,
+      "bscore_gap": -11.1
+    },
+    {
+      "rank": 66,
+      "player": "Waldschmidt, Ryan",
+      "team": "ARI",
+      "mlb_id": 814439,
+      "headshot": "https://img.mlbstatic.com/mlb-photos/image/upload/d_people:generic:headshot:67:current.png/w_213,q_auto:best/v1/people/814439/headshot/67/current",
+      "wbsr": 0.17,
+      "sb": 7,
+      "cs": 2,
+      "sb_success": 58.3,
+      "spd": 5.6,
+      "sprint_speed": 29.1,
+      "pa": 284,
+      "b_score": 47.9,
+      "predicted_bscore": 42.8,
+      "bscore_gap": 5.1
     },
     {
       "rank": 67,
@@ -16412,8 +16412,8 @@
       "sprint_speed": 27.9,
       "pa": 454,
       "b_score": 47.9,
-      "predicted_bscore": 29.8,
-      "bscore_gap": 18.1
+      "predicted_bscore": 29.7,
+      "bscore_gap": 18.2
     },
     {
       "rank": 68,
@@ -16463,8 +16463,8 @@
       "sprint_speed": 25.3,
       "pa": 657,
       "b_score": 46.9,
-      "predicted_bscore": 33.2,
-      "bscore_gap": 13.7
+      "predicted_bscore": 33.3,
+      "bscore_gap": 13.6
     },
     {
       "rank": 71,
@@ -16497,8 +16497,8 @@
       "sprint_speed": 26.6,
       "pa": 434,
       "b_score": 46.5,
-      "predicted_bscore": 35.6,
-      "bscore_gap": 10.9
+      "predicted_bscore": 35.5,
+      "bscore_gap": 11.0
     },
     {
       "rank": 73,
@@ -16582,8 +16582,8 @@
       "sprint_speed": 28.7,
       "pa": 372,
       "b_score": 45.7,
-      "predicted_bscore": 52.8,
-      "bscore_gap": -7.1
+      "predicted_bscore": 52.6,
+      "bscore_gap": -6.9
     },
     {
       "rank": 78,
@@ -16599,8 +16599,8 @@
       "sprint_speed": 28.0,
       "pa": 655,
       "b_score": 45.6,
-      "predicted_bscore": 35.0,
-      "bscore_gap": 10.6
+      "predicted_bscore": 35.1,
+      "bscore_gap": 10.5
     },
     {
       "rank": 79,
@@ -16650,8 +16650,8 @@
       "sprint_speed": 29.3,
       "pa": 655,
       "b_score": 43.5,
-      "predicted_bscore": 48.7,
-      "bscore_gap": -5.2
+      "predicted_bscore": 48.8,
+      "bscore_gap": -5.3
     },
     {
       "rank": 82,
@@ -16667,8 +16667,8 @@
       "sprint_speed": 28.3,
       "pa": 505,
       "b_score": 43.4,
-      "predicted_bscore": 49.1,
-      "bscore_gap": -5.7
+      "predicted_bscore": 49.0,
+      "bscore_gap": -5.6
     },
     {
       "rank": 83,
@@ -16752,8 +16752,8 @@
       "sprint_speed": 28.2,
       "pa": 707,
       "b_score": 42.2,
-      "predicted_bscore": 42.2,
-      "bscore_gap": 0.0
+      "predicted_bscore": 42.3,
+      "bscore_gap": -0.1
     },
     {
       "rank": 88,
@@ -16769,8 +16769,8 @@
       "sprint_speed": 26.1,
       "pa": 388,
       "b_score": 42.1,
-      "predicted_bscore": 29.1,
-      "bscore_gap": 13.0
+      "predicted_bscore": 29.0,
+      "bscore_gap": 13.1
     },
     {
       "rank": 89,
@@ -16803,8 +16803,8 @@
       "sprint_speed": 27.0,
       "pa": 553,
       "b_score": 41.8,
-      "predicted_bscore": 36.7,
-      "bscore_gap": 5.1
+      "predicted_bscore": 36.6,
+      "bscore_gap": 5.2
     },
     {
       "rank": 91,
@@ -16837,8 +16837,8 @@
       "sprint_speed": 25.6,
       "pa": 482,
       "b_score": 41.4,
-      "predicted_bscore": 40.3,
-      "bscore_gap": 1.1
+      "predicted_bscore": 40.2,
+      "bscore_gap": 1.2
     },
     {
       "rank": 93,
@@ -16854,8 +16854,8 @@
       "sprint_speed": 25.1,
       "pa": 599,
       "b_score": 41.3,
-      "predicted_bscore": 26.2,
-      "bscore_gap": 15.1
+      "predicted_bscore": 26.3,
+      "bscore_gap": 15.0
     },
     {
       "rank": 94,
@@ -16871,8 +16871,8 @@
       "sprint_speed": 27.9,
       "pa": 704,
       "b_score": 41.2,
-      "predicted_bscore": 59.8,
-      "bscore_gap": -18.6
+      "predicted_bscore": 59.9,
+      "bscore_gap": -18.7
     },
     {
       "rank": 95,
@@ -16956,8 +16956,8 @@
       "sprint_speed": 25.3,
       "pa": 698,
       "b_score": 39.5,
-      "predicted_bscore": 30.6,
-      "bscore_gap": 8.9
+      "predicted_bscore": 30.8,
+      "bscore_gap": 8.7
     },
     {
       "rank": 100,
@@ -16973,8 +16973,8 @@
       "sprint_speed": 28.1,
       "pa": 392,
       "b_score": 39.5,
-      "predicted_bscore": 47.7,
-      "bscore_gap": -8.2
+      "predicted_bscore": 47.6,
+      "bscore_gap": -8.1
     },
     {
       "rank": 101,
@@ -16990,8 +16990,8 @@
       "sprint_speed": 25.6,
       "pa": 670,
       "b_score": 39.3,
-      "predicted_bscore": 30.5,
-      "bscore_gap": 8.8
+      "predicted_bscore": 30.7,
+      "bscore_gap": 8.6
     },
     {
       "rank": 102,
@@ -17007,8 +17007,8 @@
       "sprint_speed": 26.7,
       "pa": 452,
       "b_score": 39.1,
-      "predicted_bscore": 27.7,
-      "bscore_gap": 11.4
+      "predicted_bscore": 27.6,
+      "bscore_gap": 11.5
     },
     {
       "rank": 103,
@@ -17024,8 +17024,8 @@
       "sprint_speed": 28.0,
       "pa": 426,
       "b_score": 38.8,
-      "predicted_bscore": 31.5,
-      "bscore_gap": 7.3
+      "predicted_bscore": 31.4,
+      "bscore_gap": 7.4
     },
     {
       "rank": 104,
@@ -17041,8 +17041,8 @@
       "sprint_speed": 28.2,
       "pa": 702,
       "b_score": 38.1,
-      "predicted_bscore": 41.3,
-      "bscore_gap": -3.2
+      "predicted_bscore": 41.5,
+      "bscore_gap": -3.4
     },
     {
       "rank": 105,
@@ -17092,8 +17092,8 @@
       "sprint_speed": 29.1,
       "pa": 415,
       "b_score": 37.7,
-      "predicted_bscore": 47.1,
-      "bscore_gap": -9.4
+      "predicted_bscore": 47.0,
+      "bscore_gap": -9.3
     },
     {
       "rank": 108,
@@ -17126,8 +17126,8 @@
       "sprint_speed": 29.0,
       "pa": 576,
       "b_score": 37.1,
-      "predicted_bscore": 56.7,
-      "bscore_gap": -19.6
+      "predicted_bscore": 56.6,
+      "bscore_gap": -19.5
     },
     {
       "rank": 110,
@@ -17143,8 +17143,8 @@
       "sprint_speed": 27.3,
       "pa": 562,
       "b_score": 37.1,
-      "predicted_bscore": 47.1,
-      "bscore_gap": -10.0
+      "predicted_bscore": 47.0,
+      "bscore_gap": -9.9
     },
     {
       "rank": 111,
@@ -17211,8 +17211,8 @@
       "sprint_speed": 24.9,
       "pa": 700,
       "b_score": 35.1,
-      "predicted_bscore": 32.3,
-      "bscore_gap": 2.8
+      "predicted_bscore": 32.4,
+      "bscore_gap": 2.7
     },
     {
       "rank": 115,
@@ -17262,8 +17262,8 @@
       "sprint_speed": 28.0,
       "pa": 681,
       "b_score": 34.7,
-      "predicted_bscore": 38.7,
-      "bscore_gap": -4.0
+      "predicted_bscore": 38.8,
+      "bscore_gap": -4.1
     },
     {
       "rank": 118,
@@ -17313,8 +17313,8 @@
       "sprint_speed": 25.1,
       "pa": 436,
       "b_score": 33.3,
-      "predicted_bscore": 25.3,
-      "bscore_gap": 8.0
+      "predicted_bscore": 25.2,
+      "bscore_gap": 8.1
     },
     {
       "rank": 121,
@@ -17330,8 +17330,8 @@
       "sprint_speed": 26.8,
       "pa": 667,
       "b_score": 32.8,
-      "predicted_bscore": 30.9,
-      "bscore_gap": 1.9
+      "predicted_bscore": 31.0,
+      "bscore_gap": 1.8
     },
     {
       "rank": 122,
@@ -17381,8 +17381,8 @@
       "sprint_speed": 27.1,
       "pa": 469,
       "b_score": 32.1,
-      "predicted_bscore": 30.9,
-      "bscore_gap": 1.2
+      "predicted_bscore": 30.8,
+      "bscore_gap": 1.3
     },
     {
       "rank": 125,
@@ -17432,8 +17432,8 @@
       "sprint_speed": 26.6,
       "pa": 592,
       "b_score": 31.6,
-      "predicted_bscore": 30.7,
-      "bscore_gap": 0.9
+      "predicted_bscore": 30.8,
+      "bscore_gap": 0.8
     },
     {
       "rank": 128,
@@ -17449,8 +17449,8 @@
       "sprint_speed": 27.0,
       "pa": 656,
       "b_score": 31.4,
-      "predicted_bscore": 29.0,
-      "bscore_gap": 2.4
+      "predicted_bscore": 29.1,
+      "bscore_gap": 2.3
     },
     {
       "rank": 129,
@@ -17500,8 +17500,8 @@
       "sprint_speed": 26.3,
       "pa": 631,
       "b_score": 31.0,
-      "predicted_bscore": 37.4,
-      "bscore_gap": -6.4
+      "predicted_bscore": 37.5,
+      "bscore_gap": -6.5
     },
     {
       "rank": 132,
@@ -17534,8 +17534,8 @@
       "sprint_speed": 27.1,
       "pa": 453,
       "b_score": 30.2,
-      "predicted_bscore": 27.9,
-      "bscore_gap": 2.3
+      "predicted_bscore": 27.8,
+      "bscore_gap": 2.4
     },
     {
       "rank": 134,
@@ -17568,8 +17568,8 @@
       "sprint_speed": 26.2,
       "pa": 702,
       "b_score": 29.7,
-      "predicted_bscore": 30.9,
-      "bscore_gap": -1.2
+      "predicted_bscore": 31.1,
+      "bscore_gap": -1.4
     },
     {
       "rank": 136,
@@ -17585,8 +17585,8 @@
       "sprint_speed": 26.3,
       "pa": 368,
       "b_score": 29.6,
-      "predicted_bscore": 23.7,
-      "bscore_gap": 5.9
+      "predicted_bscore": 23.6,
+      "bscore_gap": 6.0
     },
     {
       "rank": 137,
@@ -17619,8 +17619,8 @@
       "sprint_speed": 29.8,
       "pa": 531,
       "b_score": 29.0,
-      "predicted_bscore": 56.5,
-      "bscore_gap": -27.5
+      "predicted_bscore": 56.4,
+      "bscore_gap": -27.4
     },
     {
       "rank": 139,
@@ -17636,8 +17636,8 @@
       "sprint_speed": 27.3,
       "pa": 620,
       "b_score": 28.8,
-      "predicted_bscore": 34.8,
-      "bscore_gap": -6.0
+      "predicted_bscore": 34.9,
+      "bscore_gap": -6.1
     },
     {
       "rank": 140,
@@ -17670,8 +17670,8 @@
       "sprint_speed": 26.0,
       "pa": 615,
       "b_score": 28.7,
-      "predicted_bscore": 29.1,
-      "bscore_gap": -0.4
+      "predicted_bscore": 29.2,
+      "bscore_gap": -0.5
     },
     {
       "rank": 142,
@@ -17687,8 +17687,8 @@
       "sprint_speed": 25.6,
       "pa": 701,
       "b_score": 28.5,
-      "predicted_bscore": 30.7,
-      "bscore_gap": -2.2
+      "predicted_bscore": 30.9,
+      "bscore_gap": -2.4
     },
     {
       "rank": 143,
@@ -17704,8 +17704,8 @@
       "sprint_speed": 26.1,
       "pa": 686,
       "b_score": 28.4,
-      "predicted_bscore": 30.8,
-      "bscore_gap": -2.4
+      "predicted_bscore": 30.9,
+      "bscore_gap": -2.5
     },
     {
       "rank": 144,
@@ -17755,8 +17755,8 @@
       "sprint_speed": 25.5,
       "pa": 380,
       "b_score": 27.8,
-      "predicted_bscore": 23.4,
-      "bscore_gap": 4.4
+      "predicted_bscore": 23.3,
+      "bscore_gap": 4.5
     },
     {
       "rank": 147,
@@ -17908,8 +17908,8 @@
       "sprint_speed": 27.5,
       "pa": 393,
       "b_score": 23.2,
-      "predicted_bscore": 35.1,
-      "bscore_gap": -11.9
+      "predicted_bscore": 34.9,
+      "bscore_gap": -11.7
     },
     {
       "rank": 156,
@@ -17925,8 +17925,8 @@
       "sprint_speed": 26.0,
       "pa": 710,
       "b_score": 23.1,
-      "predicted_bscore": 31.8,
-      "bscore_gap": -8.7
+      "predicted_bscore": 32.0,
+      "bscore_gap": -8.9
     },
     {
       "rank": 157,
@@ -17942,8 +17942,8 @@
       "sprint_speed": 26.7,
       "pa": 433,
       "b_score": 23.1,
-      "predicted_bscore": 29.3,
-      "bscore_gap": -6.2
+      "predicted_bscore": 29.2,
+      "bscore_gap": -6.1
     },
     {
       "rank": 158,
@@ -17959,8 +17959,8 @@
       "sprint_speed": 25.3,
       "pa": 677,
       "b_score": 22.6,
-      "predicted_bscore": 35.1,
-      "bscore_gap": -12.5
+      "predicted_bscore": 35.2,
+      "bscore_gap": -12.6
     },
     {
       "rank": 159,
@@ -18010,8 +18010,8 @@
       "sprint_speed": 25.4,
       "pa": 692,
       "b_score": 21.8,
-      "predicted_bscore": 27.9,
-      "bscore_gap": -6.1
+      "predicted_bscore": 28.1,
+      "bscore_gap": -6.3
     },
     {
       "rank": 162,
@@ -18027,8 +18027,8 @@
       "sprint_speed": 24.7,
       "pa": 500,
       "b_score": 21.0,
-      "predicted_bscore": 26.7,
-      "bscore_gap": -5.7
+      "predicted_bscore": 26.6,
+      "bscore_gap": -5.6
     },
     {
       "rank": 163,
@@ -18061,8 +18061,8 @@
       "sprint_speed": 26.1,
       "pa": 696,
       "b_score": 20.3,
-      "predicted_bscore": 30.9,
-      "bscore_gap": -10.6
+      "predicted_bscore": 31.0,
+      "bscore_gap": -10.7
     },
     {
       "rank": 165,
@@ -18078,8 +18078,8 @@
       "sprint_speed": 27.2,
       "pa": 693,
       "b_score": 20.3,
-      "predicted_bscore": 39.3,
-      "bscore_gap": -19.0
+      "predicted_bscore": 39.4,
+      "bscore_gap": -19.1
     },
     {
       "rank": 166,
@@ -18112,8 +18112,8 @@
       "sprint_speed": 27.0,
       "pa": 450,
       "b_score": 19.4,
-      "predicted_bscore": 26.3,
-      "bscore_gap": -6.9
+      "predicted_bscore": 26.2,
+      "bscore_gap": -6.8
     },
     {
       "rank": 168,
@@ -18129,8 +18129,8 @@
       "sprint_speed": 26.6,
       "pa": 638,
       "b_score": 19.3,
-      "predicted_bscore": 29.6,
-      "bscore_gap": -10.3
+      "predicted_bscore": 29.7,
+      "bscore_gap": -10.4
     },
     {
       "rank": 169,
@@ -18163,8 +18163,8 @@
       "sprint_speed": 27.8,
       "pa": 638,
       "b_score": 18.7,
-      "predicted_bscore": 38.8,
-      "bscore_gap": -20.1
+      "predicted_bscore": 38.9,
+      "bscore_gap": -20.2
     },
     {
       "rank": 171,
@@ -18180,8 +18180,8 @@
       "sprint_speed": 26.4,
       "pa": 636,
       "b_score": 18.6,
-      "predicted_bscore": 29.0,
-      "bscore_gap": -10.4
+      "predicted_bscore": 29.1,
+      "bscore_gap": -10.5
     },
     {
       "rank": 172,
@@ -18197,8 +18197,8 @@
       "sprint_speed": 26.7,
       "pa": 702,
       "b_score": 18.6,
-      "predicted_bscore": 32.9,
-      "bscore_gap": -14.3
+      "predicted_bscore": 33.0,
+      "bscore_gap": -14.4
     },
     {
       "rank": 173,
@@ -18231,8 +18231,8 @@
       "sprint_speed": 26.0,
       "pa": 448,
       "b_score": 18.3,
-      "predicted_bscore": 25.8,
-      "bscore_gap": -7.5
+      "predicted_bscore": 25.7,
+      "bscore_gap": -7.4
     },
     {
       "rank": 175,
@@ -18248,8 +18248,8 @@
       "sprint_speed": 25.7,
       "pa": 446,
       "b_score": 18.3,
-      "predicted_bscore": 25.7,
-      "bscore_gap": -7.4
+      "predicted_bscore": 25.6,
+      "bscore_gap": -7.3
     },
     {
       "rank": 176,
@@ -18384,8 +18384,8 @@
       "sprint_speed": 27.3,
       "pa": 607,
       "b_score": 16.2,
-      "predicted_bscore": 29.7,
-      "bscore_gap": -13.5
+      "predicted_bscore": 29.8,
+      "bscore_gap": -13.6
     },
     {
       "rank": 184,
@@ -18452,8 +18452,8 @@
       "sprint_speed": 25.9,
       "pa": 635,
       "b_score": 14.7,
-      "predicted_bscore": 25.8,
-      "bscore_gap": -11.1
+      "predicted_bscore": 25.9,
+      "bscore_gap": -11.2
     },
     {
       "rank": 188,
@@ -18469,8 +18469,8 @@
       "sprint_speed": 26.1,
       "pa": 633,
       "b_score": 14.6,
-      "predicted_bscore": 26.4,
-      "bscore_gap": -11.8
+      "predicted_bscore": 26.5,
+      "bscore_gap": -11.9
     },
     {
       "rank": 189,
@@ -18486,8 +18486,8 @@
       "sprint_speed": 26.6,
       "pa": 410,
       "b_score": 14.0,
-      "predicted_bscore": 24.2,
-      "bscore_gap": -10.2
+      "predicted_bscore": 24.1,
+      "bscore_gap": -10.1
     },
     {
       "rank": 190,
@@ -18503,8 +18503,8 @@
       "sprint_speed": 26.0,
       "pa": 640,
       "b_score": 13.9,
-      "predicted_bscore": 28.6,
-      "bscore_gap": -14.7
+      "predicted_bscore": 28.7,
+      "bscore_gap": -14.8
     },
     {
       "rank": 191,
@@ -18520,8 +18520,8 @@
       "sprint_speed": 25.3,
       "pa": 420,
       "b_score": 13.5,
-      "predicted_bscore": 22.0,
-      "bscore_gap": -8.5
+      "predicted_bscore": 21.9,
+      "bscore_gap": -8.4
     },
     {
       "rank": 192,
@@ -18571,8 +18571,8 @@
       "sprint_speed": 24.9,
       "pa": 631,
       "b_score": 12.4,
-      "predicted_bscore": 22.7,
-      "bscore_gap": -10.3
+      "predicted_bscore": 22.8,
+      "bscore_gap": -10.4
     },
     {
       "rank": 195,
@@ -18622,8 +18622,8 @@
       "sprint_speed": 25.1,
       "pa": 659,
       "b_score": 10.8,
-      "predicted_bscore": 26.5,
-      "bscore_gap": -15.7
+      "predicted_bscore": 26.6,
+      "bscore_gap": -15.8
     },
     {
       "rank": 198,
@@ -18673,8 +18673,8 @@
       "sprint_speed": 25.7,
       "pa": 668,
       "b_score": 7.6,
-      "predicted_bscore": 27.7,
-      "bscore_gap": -20.1
+      "predicted_bscore": 27.9,
+      "bscore_gap": -20.3
     }
   ]
 }
